@@ -23,7 +23,7 @@ Because this one shows:
 - my early interest in chatbots  
 - my habit of giving programs a personality  
 - my chaotic but creative coding style  
-- my progression between late 2025 and early 2026  
+- my progression (early 2026)  
 
 And because it’s funny.  
 A README without attitude is just a PDF.
